@@ -1,0 +1,12 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingBottom="170dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+    <ImageButton android:id="@+id/back" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginEnd="12dp" android:background="@drawable/bg_back" android:src="@drawable/ic_back" android:contentDescription="Back" />
+    <TextView android:id="@+id/folder_title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/Title" />
+    <ImageButton android:id="@+id/folder_more" android:layout_width="40dp" android:layout_height="40dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_more" android:contentDescription="Folder options" />
+</LinearLayout>
+<TextView android:id="@+id/folder_about" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/mut" />
+<LinearLayout android:id="@+id/stats" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="10dp" />
+<LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

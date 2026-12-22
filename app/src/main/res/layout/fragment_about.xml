@@ -1,0 +1,27 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginBottom="14dp">
+            <ImageButton android:id="@+id/back" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginEnd="12dp" android:background="@drawable/bg_back" android:src="@drawable/ic_back" android:contentDescription="Back" />
+            <TextView android:id="@+id/page_title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="InExpo – About" />
+        </LinearLayout>
+
+        <ImageView android:layout_width="96dp" android:layout_height="96dp" android:layout_gravity="center_horizontal" android:src="@drawable/ic_brand" android:contentDescription="InExpo logo" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" style="@style/Title" android:text="InExpo" android:paddingTop="8dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="EXPENSE TRACKER" android:letterSpacing="0.2" android:textColor="@color/purple" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Version 2.4" android:textColor="@color/mut" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Smart Expense Tracking. Better Financial Control." android:paddingTop="8dp" android:paddingBottom="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="About InExpo" android:textStyle="bold" android:paddingTop="10dp" android:paddingBottom="8dp" />
+        <TextView style="@style/Card" android:lineSpacingExtra="4dp" android:text="InExpo is a smart and simple expense and income tracking application designed to help users manage their daily expenses and income, organize transactions, and understand their spending and earning habits." />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Key Features" android:textStyle="bold" android:paddingTop="10dp" android:paddingBottom="8dp" />
+        <TextView style="@style/Card" android:lineSpacingExtra="4dp" android:text="• Track daily expenses and income\n• Organize transactions into collections\n• Monthly expense and income analysis\n• Category-wise spending reports\n• Transaction history\n• Detect expenses and income from bank SMS\n• Export to CSV, Excel and PDF\n• Data backup and restore" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="What\'s New" android:textStyle="bold" android:paddingTop="10dp" android:paddingBottom="8dp" />
+        <TextView style="@style/Card" android:lineSpacingExtra="4dp" android:text="• Export data as CSV, Excel and PDF\n• Income analysis\n• GitHub support, reviews and updates\n• Splash screen and security improvements" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Application Information" android:textStyle="bold" android:paddingTop="10dp" android:paddingBottom="8dp" />
+        <TextView style="@style/Card" android:lineSpacingExtra="4dp" android:text="App Name: InExpo\nVersion: 2.4\nPlatform: Android\nDeveloper: ideagrapher" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Legal &amp; Support" android:textStyle="bold" android:paddingTop="10dp" android:paddingBottom="8dp" />
+        <LinearLayout android:id="@+id/legal" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Additional Information" android:textStyle="bold" android:paddingTop="10dp" android:paddingBottom="8dp" />
+        <LinearLayout android:id="@+id/more" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="© 2026 InExpo\nCreated by ideagrapher" android:textColor="@color/mut" android:paddingVertical="16dp" />
+    </LinearLayout>
+</ScrollView>

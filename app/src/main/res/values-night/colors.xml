@@ -1,0 +1,13 @@
+<resources>
+    <color name="purple">#A98BFF</color>
+    <color name="on_purple">#180F33</color>
+    <color name="soft">#2A2340</color>
+    <color name="screen">#121019</color>
+    <color name="card">#1D1A28</color>
+    <color name="line">#302B42</color>
+    <color name="fg">#EFECF9</color>
+    <color name="mut">#A29CB8</color>
+    <color name="income">#55D18C</color>
+    <color name="expense">#FF7F87</color>
+    <color name="soft_red">#3A1F26</color>
+</resources>
